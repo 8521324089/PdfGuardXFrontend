@@ -1,0 +1,10 @@
+@reference "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional: a small safety class so you can check Tailwind is active */
+.test-tailwind {
+  @apply text-indigo-600 text-3xl font-bold;
+}
